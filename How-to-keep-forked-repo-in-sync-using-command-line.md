@@ -1,4 +1,4 @@
-#### Initial setup (one time only)
+#### Initial setup (needed one time only)
 Fork las-picks using GitHub web interface
 
 Clone your forked repo to the workstation (requires ssh keys)
