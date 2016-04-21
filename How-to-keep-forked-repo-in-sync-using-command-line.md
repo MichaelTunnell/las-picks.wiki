@@ -1,5 +1,3 @@
-### How to keep forked repo in sync using command line
-
 #### Initial setup (one time only)
 Fork las-picks using GitHub web interface
 
